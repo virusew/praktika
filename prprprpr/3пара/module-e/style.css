@@ -1,0 +1,23 @@
+body {
+    margin: 30px;
+    font-family: Arial;
+}
+
+.list {
+    display: flex;
+    gap: 20px;
+}
+
+.list a {
+    width: 300px;
+    color: black;
+    border: 1px solid #ccc;
+}
+
+.list img {
+    width: 100%;
+}
+
+.list p {
+    margin: 10px;
+}

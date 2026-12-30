@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    background: #111;
+    overflow: hidden;
+}
+
+.space {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    margin: 0 auto;
+}
+
+.sun, .earth, .moon {
+    position: absolute;
+    background-image: url(sprite.png);
+}
+
+.sun {
+    left: 200px;
+    top: 200px;
+    width: 200px;
+    height: 200px;
+    background-size: 600px 200px;
+}
+
+.orbit {
+    position: absolute;
+    left: 80px;
+    top: 80px;
+    width: 440px;
+    height: 440px;
+    animation: spin 8s linear infinite;
+}
+
+.earth-box {
+    position: absolute;
+    left: 370px;
+    top: 150px;
+    width: 140px;
+    height: 140px;
+    animation: spin 8s linear infinite reverse;
+}
+
+.earth {
+    left: 10px;
+    top: 10px;
+    width: 120px;
+    height: 120px;
+    background-size: 360px 120px;
+    background-position: -120px 0;
+}
+
+.moon-orbit {
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    animation: spin 2s linear infinite;
+}
+
+.moon {
+    left: 95px;
+    top: 35px;
+    width: 70px;
+    height: 70px;
+    background-size: 210px 70px;
+    background-position: -140px 0;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

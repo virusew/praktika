@@ -1,0 +1,40 @@
+table {
+     border-collapse: collapse;
+      margin-bottom: 15px;
+}
+th, td { 
+    border: 1px solid black;
+    padding: 8px;
+}
+th {
+     background: lightblue; 
+}
+
+#okno {
+     border: none;
+      border-radius: 10px;
+       padding: 20px;
+}
+#okno::backdrop { 
+    background: rgba(0, 0, 0, 0.5); 
+}
+
+.verno {
+     display: none;
+}
+form:valid .verno {
+     display: inline-block; 
+}
+form:valid .neverno {
+     display: none; 
+}
+
+.oshibka { 
+    color: red;
+     opacity: 0;
+      transition: opacity 0s 3s;
+}
+.neverno:active ~ .oshibka {
+     opacity: 1;
+      transition: opacity 0s; 
+}

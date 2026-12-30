@@ -1,0 +1,101 @@
+.box {
+    position: relative;
+    width: 120px;
+    margin: 50px auto;
+    padding: 10px 20px;
+    background: #333;
+    border-radius: 20px;
+}
+
+.light {
+    width: 120px;
+    height: 120px;
+    margin: 10px 0;
+    border-radius: 50%;
+    opacity: 0.2;
+}
+
+.red {
+    background: red;
+    animation: red 13s step-end infinite;
+}
+
+.yellow {
+    background: yellow;
+    animation: yellow 13s step-end infinite;
+}
+
+.green {
+    background: lime;
+    animation: green 13s step-end infinite;
+}
+
+.num {
+    position: absolute;
+    left: 180px;
+    font-size: 70px;
+    font-family: Arial;
+}
+
+.num-red { top: 40px; }
+.num-yellow { top: 170px; }
+.num-green { top: 300px; }
+
+.num-red::after {
+    content: "";
+    animation: num-red 13s step-end infinite;
+}
+
+.num-yellow::after {
+    content: "";
+    animation: num-yellow 13s step-end infinite;
+}
+
+.num-green::after {
+    content: "";
+    animation: num-green 13s step-end infinite;
+}
+
+@keyframes green {
+    0% { opacity: 1; }
+    38.46% { opacity: 0.2; }
+}
+
+@keyframes yellow {
+    0% { opacity: 0.2; }
+    38.46% { opacity: 1; }
+    61.54% { opacity: 0.2; }
+}
+
+@keyframes red {
+    0% { opacity: 0.2; }
+    61.54% { opacity: 1; }
+    100% { opacity: 1; }
+}
+
+@keyframes num-green {
+    0% { content: "5"; }
+    7.69% { content: "4"; }
+    15.38% { content: "3"; }
+    23.08% { content: "2"; }
+    30.77% { content: "1"; }
+    38.46% { content: ""; }
+}
+
+@keyframes num-yellow {
+    0% { content: ""; }
+    38.46% { content: "3"; }
+    46.15% { content: "2"; }
+    53.85% { content: "1"; }
+    61.54% { content: ""; }
+}
+
+@keyframes num-red {
+    0% { content: ""; }
+    61.54% { content: "5"; }
+    69.23% { content: "4"; }
+    76.92% { content: "3"; }
+    84.62% { content: "2"; }
+    92.31% { content: "1"; }
+    100% { content: "1"; }
+}
